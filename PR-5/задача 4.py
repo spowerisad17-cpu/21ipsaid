@@ -2,12 +2,12 @@ import math
 
 
 def calculate_rectangle_area(width, height):
-    """Вычисляет площадь прямоугольника."""
+    "Вычисляет площадь прямоугольника."
     return width * height
 
 
 def calculate_circle_area(radius):
-    """Вычисляет площадь круга."""
+    "Вычисляет площадь круга."
     return math.pi * radius ** 2
 
 
